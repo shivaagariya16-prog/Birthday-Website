@@ -23,7 +23,7 @@ window.BDAY_CONFIG = {
   nickname: "Khushi",      // what you call her. "" = use her name instead
   lights: " KHUSHI",            // what the sign spells at the big moment.
                          // "" = her name. Up to 20 letters; spaces allowed.
-                         // Examples: "Khushi", "HBD BABY". Two words can wrap to two lines.
+                         // Examples: "name", "HBD BABY". Two words can wrap to two lines.
   portrait: "assets/images/person.png",   // her picture for the "Starring" slide. "" = none
 
   /* ---------- 2. Who it's from -------------------------------------------- */
@@ -60,7 +60,7 @@ window.BDAY_CONFIG = {
   music: {
     src: "assets/audio/hbd.mp3",   // "" = no music at all
     volume: 0.9,                   // 0 (silent) to 1 (full)
-    // At the big moment the room sings "happy birthday dear ..." and her Khushi 
+    // At the big moment the room sings "happy birthday dear ..." and her name 
     // lights up exactly on the name. These three numbers fit hbd.mp3 only.
     // Using another song? Leave them alone: when your song is a different
     // length, the page notices and restarts your song from the top instead.
@@ -135,7 +135,7 @@ and make it the best memory..
 
 lastly...
 I'd like to wish you one more time
-a very happy birthday Khushi ❤️
+a very happy birthday name ❤️
 `,
 
   /* ---------- 8. Analytics (optional) -------------------------------------- */
@@ -148,7 +148,7 @@ a very happy birthday Khushi ❤️
   // A line that uses {from} is simply not shown while "from" (part 2) is "".
   ui: {
     meta: {
-      title: "Happy birthday, {Khushi}"                     // the browser tab
+      title: "Happy birthday, {name}"                     // the browser tab
     },
     chrome: {                                             // the thin bar at the top
       slate: "Scene {n} of {total}",
@@ -158,7 +158,7 @@ a very happy birthday Khushi ❤️
     },
     countdown: {                                          // only if birthdayDate is in the future
       slug: "INT. A DARK ROOM — NOT YET",
-      lead: "Not yet, {Khushi}.",
+      lead: "Not yet, {name}.",
       line: "This room opens at midnight on your birthday.",
       oneDay: "{n} DAY",                                  // shown before the clock: 1 DAY 03:14:09
       manyDays: "{n} DAYS",                               // 2 DAYS 03:14:09
@@ -167,9 +167,9 @@ a very happy birthday Khushi ❤️
     },
     dark: {                                               // scene 1: the dark room
       slug: "INT. A DARK ROOM — {time}",
-      leadOfficial: "It’s officially your birthday, {Khushi}.",   // first hour of the day
-      leadToday: "It’s your birthday, {Khushi}.",                 // later on the birthday
-      leadDefault: "Happy birthday, {Khushi}.",                   // any other time
+      leadOfficial: "It’s officially your birthday, {name}.",   // first hour of the day
+      leadToday: "It’s your birthday, {name}.",                 // later on the birthday
+      leadDefault: "Happy birthday, {name}.",                   // any other time
       line: "Every light in here is yours to turn on.",
       cordLabel: "Pull for the lights",
       cordAria: "Pull the cord to turn on the lights",
@@ -186,7 +186,7 @@ a very happy birthday Khushi ❤️
     },
     projector: {                                          // scene 3: the photos
       starring: "STARRING",
-      portraitAlt: "{Khushi}",
+      portraitAlt: "{name}",
       next: "Next photo",
       back: "Back",
       skip: "Skip to the cake",
@@ -216,8 +216,8 @@ a very happy birthday Khushi ❤️
       wishMade: "(Wish made at {time}. Don’t tell anyone.)",
       openCard: "Open your card",
       encore: "Light your name again",
-      sr: "Happy birthday, {Khushi}. Your name is in lights.",
-      srCustom: "Happy birthday, {Khushi}. The sign says {lights}."
+      sr: "Happy birthday, {name}. Your name is in lights.",
+      srCustom: "Happy birthday, {name}. The sign says {lights}."
     },
     card: {                                               // scene 6: the cue cards
       next: "Next card",
@@ -228,7 +228,7 @@ a very happy birthday Khushi ❤️
       readAll: "Read it all at once"
     },
     letter: {                                             // the whole message on one page
-      heading: "For {Khushi}",
+      heading: "For {name}",
       stamp: "({date} · {time})",
       signoff: "— {from}",
       save: "Save it as a picture",
