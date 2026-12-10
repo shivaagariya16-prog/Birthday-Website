@@ -21,7 +21,7 @@ window.BDAY_CONFIG = {
   /* ---------- 1. Who it's for --------------------------------------------- */
   name: "Khushi",        // her name, the way you'd write it in a sentence
   nickname: "Khushi",      // what you call her. "" = use her name instead
-  lights: " KHUSHI",            // what the sign spells at the big moment.
+  lights: "KHUSHI",            // what the sign spells at the big moment.
                          // "" = her name. Up to 20 letters; spaces allowed.
                          // Examples: "name", "HBD BABY". Two words can wrap to two lines.
   portrait: "assets/images/person.png",   // her picture for the "Starring" slide. "" = none
@@ -135,7 +135,7 @@ and make it the best memory..
 
 lastly...
 I'd like to wish you one more time
-a very happy birthday name ❤️
+a very happy birthday Khushi ❤️
 `,
 
   /* ---------- 8. Analytics (optional) -------------------------------------- */
@@ -148,7 +148,7 @@ a very happy birthday name ❤️
   // A line that uses {from} is simply not shown while "from" (part 2) is "".
   ui: {
     meta: {
-      title: "Happy birthday, {name}"                     // the browser tab
+      title: "Happy birthday, {name}",                     // the browser tab
     },
     chrome: {                                             // the thin bar at the top
       slate: "Scene {n} of {total}",
