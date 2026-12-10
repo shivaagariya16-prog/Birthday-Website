@@ -40,7 +40,7 @@ window.BDAY_CONFIG = {
   clock: "12h",          // "12h" shows 12:03 AM, "24h" shows 00:03
 
   /* ---------- 4. The cake -------------------------------------------------- */
-  age: null,             // optional. A number like 24 puts number candles "2" and "4"
+  age: 18,             // optional. A number like 24 puts number candles "2" and "4"
                          // on the cake. null = plain candles instead
   candles: 5,            // how many plain candles when age is null (1 to 9)
 
@@ -50,11 +50,14 @@ window.BDAY_CONFIG = {
   // folder are copies of them. To add a photo, put it in assets/images, copy the
   // example line below, remove the // in front of it and change the file name.
   // To remove a photo, delete its line.
-  photos: [
-    { src: "assets/images/photo1.jpg", caption: "" },
-    { src: "assets/images/photo2.jpg", caption: "" },
-    // { src: "assets/images/photo3.jpg", caption: "" },
-  ],
+ photos: [
+  { src: "assets/images/photo1.png", caption: "Birthday girl ❤️" },
+  { src: "assets/images/photo2.png", caption: "Angel ✨" },
+  { src: "assets/images/photo3.png", caption: "Beautiful memories 💕" },
+  { src: "assets/images/photo4.png", caption: "Pretty smile 🌸" },
+  { src: "assets/images/photo5.png", caption: "Stay beautiful ❤️" },
+],
+   
 
   /* ---------- 6. Music ----------------------------------------------------- */
   music: {
@@ -73,7 +76,7 @@ window.BDAY_CONFIG = {
   // One line here = one line on a card. An EMPTY line starts the next card.
   // Up to 5 lines fit on a card; a longer card is split into smaller cards for you.
   // No empty lines at all? Then the lines are grouped into cards of about 3.
-  // Every word is shown exactly as you type it.
+  // Every word is shown exactly as you type it.h
   message: `
 Today is...
 as beautiful as other days
