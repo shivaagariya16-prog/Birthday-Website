@@ -83,53 +83,53 @@ as beautiful as other days 🌸
 
 but you realize
 another year has gone
-in a blink of the eyes🧿
+in a blink of the eyes 🧿
 
 however
-Do you know..?
+Do you know..? 🤔
 today is just special
 so special to you 🤗
 
 that's why
-Let's make it...
+Let's make it... ✨
 the best celebration ever 🥹
 
 and let me share...
 a piece of happiness to you
 I made all this... ❣️
-as a birthday present to you 
+as a birthday present to you ✨
 
-I'm glad we met on zzz
+I'm glad we met on zzz 🌸
 thanks for the friendship we made
 thanks for everything 🤗
 
-I wish you all the best
+I wish you all the best 🎋
 May your life be at ease
 May all your wishes come true 🍁
 
 Remember
-your ambitions
+your ambitions 🕊️
 you live as a free bird...
 flying in the blue sky ⛅
 
 Now things are different...
 real story of your life 🫀
 is just about to begin
-indeed..
+indeed..🫧
 
 but...
-don't worry
+don't worry 🗿
 
 because...
-God has your back✨
+God has your back 🌜
 
 and
 this year will be better
 and I hope
 you'll find...🫶
-happiness along the way
+happiness along the way 📸
 
-keep your spirit up
+keep your spirit up ✨
 enjoy every single moment...❣️
 that you experience today
 
