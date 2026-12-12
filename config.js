@@ -79,41 +79,41 @@ window.BDAY_CONFIG = {
   // Every word is shown exactly as you type it.h
   message: `
 Today is...
-as beautiful as other days
+as beautiful as other days 🌸
 
 but you realize
 another year has gone
-in a blink of the eyes
+in a blink of the eyes🧿
 
 however
 Do you know..?
 today is just special
-so special to you
+so special to you 🤗
 
 that's why
 Let's make it...
-the best celebration ever
+the best celebration ever 🥹
 
 and let me share...
 a piece of happiness to you
-I made all this...
-as a birthday present to you
+I made all this... ❣️
+as a birthday present to you 
 
 I'm glad we met on zzz
 thanks for the friendship we made
-thanks for everything
+thanks for everything 🤗
 
 I wish you all the best
 May your life be at ease
-May all your wishes come true
+May all your wishes come true 🍁
 
 Remember
 your ambitions
 you live as a free bird...
-flying in the blue sky
+flying in the blue sky ⛅
 
 Now things are different...
-real story of your life
+real story of your life 🫀
 is just about to begin
 indeed..
 
@@ -121,25 +121,26 @@ but...
 don't worry
 
 because...
-God has your back
+God has your back✨
 
 and
 this year will be better
 and I hope
-you'll find...
+you'll find...🫶
 happiness along the way
 
 keep your spirit up
-enjoy every single moment...
+enjoy every single moment...❣️
 that you experience today
 
 fill it with your most beautiful smile
-and make it the best memory..
+and make it the best memory.. 🥹
 
 lastly...
 I'd like to wish you one more time
 a very happy birthday Khushi ❤️
 `,
+   your - khushbu ❣️
 
   /* ---------- 8. Analytics (optional) -------------------------------------- */
   googleAnalyticsId: "G-8SQ2H9J48M",   // "" = no tracking script is loaded at all
