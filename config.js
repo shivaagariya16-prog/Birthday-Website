@@ -140,7 +140,7 @@ lastly...
 I'd like to wish you one more time
 a very happy birthday Khushi ❤️
 `,
-   your - khushbu ❣️
+   yours - khushbu ❣️
 
   /* ---------- 8. Analytics (optional) -------------------------------------- */
   googleAnalyticsId: "G-8SQ2H9J48M",   // "" = no tracking script is loaded at all
